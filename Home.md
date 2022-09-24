@@ -1,0 +1,3 @@
+# Introducción:  
+Con el fin de cumplir con los objetivos propuestos en la guía por el profesor, se llevó a cabo esta práctica de laboratorio, la cual consistió en realizar la configuración y simulación de una Red LAN, con unos requisitos establecidos, como lo pueden ser los direccionamientos (direcciones IP, mascaras de subred, default gateway) o las asignaciones de VLAN's, de todo esto hablaremos más adelante y daremos mayor enfoque, adicionalmente se muestra el diagrama de topología de red LAN que se asignó en la guía.<br><br>
+![image](https://user-images.githubusercontent.com/105022476/192116140-e608afd6-edb7-4ccd-b093-716f2b324bfe.png)
