@@ -14,7 +14,7 @@ Adicionalmente, por la vista física cabe aclarar que se realizó el respectivo 
 
 # Paso 2:
 **_2. Realice la configuración básica de los switches y router CISCO de acuerdo con el procedimiento o lista de pasos propuestos en las lecturas recomendadas. Asigne manualmente a cada una de las interfaces de red las direcciones IP mostradas en la Tabla 1._** <br><br>
-Se configuraron las interfaces de red ya mencionadas como los son el router, los switches y los PC’s, tanto a los switch como al router se le realizaron las configuraciones básicas que se encuentran en las lecturas del curso: (Juan M. Aranda. Cisco Switch - Basic configuration. Slides.). Como se muestra en la imagen son unos pocos comandos que se usaron en su momento en la Command Line Interface del router, precisamente para su configuración.<br><br>
+Se configuraron las interfaces de red ya mencionadas como los son el router, los switches y los PC’s, tanto a los switch como al router se le realizaron las configuraciones básicas que se encuentran en las lecturas del curso: (Juan M. Aranda. Cisco Switch - Basic configuration. Slides.). Como se muestra en la imagen son unos pocos comandos que se usaron en su momento en la Command Line Interface del router, precisamente para su configuración._ (Como aclaración, las contraseñas que se usaron para todas las configuraciones, fue cisco123)_<br><br>
 ![image](https://user-images.githubusercontent.com/105022476/192127330-6a8d2388-3b60-44a9-9bd4-118b6acd072d.png)<br><br>
 De igual forma se realizó la respectiva configuración para cada uno de los switches, en la imagen se muestra un poco de la configuración básica del switch 2.<br><br>
 ![image](https://user-images.githubusercontent.com/105022476/192127378-62d638a1-5f21-4571-b08e-0844b4fc7d4c.png)<br><br>
@@ -64,4 +64,42 @@ Como puede observar esta imagen muestra la verificación realizada desde el PC1,
 * El Switch2 el cual se encuentra resaltado en verde.
 * El Switch3 el cual se encuentra resaltado en azul.
 * El Router1 el cual se encuentra resaltado en naranja.
+# Paso 10:
+**_10. Analice el tráfico generado en la LAN al verificar la conectividad de un PC a otro y de un PC al gateway. Adicionalmente, entre dos PCs pertenecientes a VLANs distintas. Justifique su análisis utilizando capturas con el simulador de Cisco Packet Tracer (vista simulación)._**
+<br><br>
+Al realizar el primer análisis desde el PC1 haciendo ping a la default gateway, podemos observar que con el primer paquete realizó el siguiente recorrido: (Como anotación aclarar que en las imágenes del recorrido se omitieron los patch panel de interconexión y los wall mount).<br>
+Primeramente, el PC1 genero el paquete.<br><br>
+ 
+![image](https://user-images.githubusercontent.com/105022476/192165223-46204510-6b1b-4564-b83b-8cee23df3ff3.png)
+
+El paquete viaja al Switch1.<br><br>
+ 
+![image](https://user-images.githubusercontent.com/105022476/192165235-44767e27-841f-4b23-adf8-9477e1777948.png)
+
+Desde el Switch1 viaja al Switch3 (El switch raíz).<br><br>
+ 
+![image](https://user-images.githubusercontent.com/105022476/192165237-1a27690a-e2fe-4d04-8d15-e61a21d7388d.png)
+
+Una vez allí es dirigido al Switch2. <br><br>
+ 
+![image](https://user-images.githubusercontent.com/105022476/192165239-7ee02fd6-7cef-4cfd-9e03-41fe9c8a748e.png)
+
+Y para llegar a la default Gateway va hacia el Router1.<br><br>
+ 
+![image](https://user-images.githubusercontent.com/105022476/192165321-b9db5c28-8205-4c9e-b052-b7763b331d45.png)
+
+De esta manera ya hemos completado la primera parte del trayecto, desde el PC1 hasta el Router1, pero aún falta que el paquete regrese al PC1, el cual lo hace satisfactoriamente, continuando por el mismo camino pero inversamente, es decir con la siguiente ruta: Router1/Switch2/Switch3/Switch1/PC1. Y hasta ese momento se ve que el comando de ping arroja una respuesta satisfactoria, como puede ver en la imagen, junto a todo el trayecto de dicho paquete, esta vez incluyendo los patch panel de interconexión y los wall mount, adicionalmente una imagen de todo el trayecto del paquete visto desde la vista lógica.<br><br> 
+![image](https://user-images.githubusercontent.com/105022476/192165294-30ad5a04-72e3-4a52-a285-401b1b2f64f6.png)
+![image](https://user-images.githubusercontent.com/105022476/192165301-8c288c15-7e78-4b95-85fb-c383bda8121a.png)
+
+Ahora para PC1 que pertenece a la VLAN 30 hasta el PC2 que pertenece a la VLAN 15, realiza prácticamente el mismo recorrido exceptuando que una vez llega al switch 1 por segunda vez ahora lo dirige al PC2 como puede ver en la siguiente imagen<br><br>
+ 
+![image](https://user-images.githubusercontent.com/105022476/192165370-859d06d9-0e14-4de2-b0d1-4fefe9cb6a60.png)
+
+Y para regresar al PC1, sencillamente realiza el mismo trayecto, pero a la inversa<br><br>
+ 
+![image](https://user-images.githubusercontent.com/105022476/192165379-0dd2be16-4f14-4b23-9bc1-8d9b54c21b4b.png)
+
+Y una vez ha llegado al PC1 se ve que el comando de ping arroja una respuesta satisfactoria, como puede ver en la imagen, junto a todo el trayecto de dicho paquete.<br><br>
+
 
