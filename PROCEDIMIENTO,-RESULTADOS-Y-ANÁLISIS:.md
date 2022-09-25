@@ -1,5 +1,5 @@
 # Paso 1:
-**_1. Monte la topología lógica en la sala de redes emulado (topología física) en CISCO Packet Tracer. Utilice los modelos de Switch CISCO Serie 2960 y Router Cisco 2811._** <br>
+**_1. Monte la topología lógica en la sala de redes emulado (topología física) en CISCO Packet Tracer. Utilice los modelos de Switch CISCO Serie 2960 y Router Cisco 2811._** <br><br>
 Como se comenta en dicho paso, se realizó el montaje de la topología de red LAN usando únicamente la topología física del programa Cisco Packet Tracer. La cual en la vista lógica luce como en la siguiente imagen: <br><br>
 ![image](https://user-images.githubusercontent.com/105022476/192126936-c49b171a-2669-41cc-b53e-99fc2801ffb3.png)
 Agregar que los dispositivos que la conforman son:
@@ -11,3 +11,16 @@ En cuanto al color de los cables, se tiene que los de color verde oscuro, son la
 ![image](https://user-images.githubusercontent.com/105022476/192127066-e558ec4b-494a-4adc-8b04-855eddc5c5fc.png)<br><br>
 Adicionalmente, por la vista física cabe aclarar que se realizó el respectivo cableado estructurado con sus respectivos “bend points”, con el fin de que se vea organizado y simular como si fuera ambientado en una edificación real.<br><br>
 ![image](https://user-images.githubusercontent.com/105022476/192127121-1675316d-11c8-4122-85cf-360df86a3279.png)
+
+# Paso 2:
+**_2. Realice la configuración básica de los switches y router CISCO de acuerdo con el procedimiento o lista de pasos propuestos en las lecturas recomendadas. Asigne manualmente a cada una de las interfaces de red las direcciones IP mostradas en la Tabla 1._** <br><br>
+Se configuraron las interfaces de red ya mencionadas como los son el router, los switches y los PC’s, tanto a los switch como al router se le realizaron las configuraciones básicas que se encuentran en las lecturas del curso: (Juan M. Aranda. Cisco Switch - Basic configuration. Slides.). Como se muestra en la imagen son unos pocos comandos que se usaron en su momento en la Command Line Interface del router, precisamente para su configuración.
+![image](https://user-images.githubusercontent.com/105022476/192127330-6a8d2388-3b60-44a9-9bd4-118b6acd072d.png)<br><br>
+De igual forma se realizó la respectiva configuración para cada uno de los switches, en la imagen se muestra un poco de la configuración básica del switch 2.<br><br>
+![image](https://user-images.githubusercontent.com/105022476/192127378-62d638a1-5f21-4571-b08e-0844b4fc7d4c.png)<br><br>
+A los PC’s se les asignó las IP, mascará de subred, y default gateway, basados en la siguiente tabla, considerando que el valor de nuestra x será 10.<br><br>
+![image](https://user-images.githubusercontent.com/105022476/192127411-bf379578-de40-4d49-b306-08e847bff96b.png)<br><br>
+Todas estas asignaciones, se realizaron mediante la aplicación de IP configuration que se encuentra en el desktop de cada pc. <br><br>
+![image](https://user-images.githubusercontent.com/105022476/192127426-ab6fd9b9-891a-4ac0-b749-6dd5f796bbd3.png)
+
+
