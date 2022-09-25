@@ -22,5 +22,9 @@ A los PC’s se les asignó las IP, mascará de subred, y default gateway, basad
 ![image](https://user-images.githubusercontent.com/105022476/192127411-bf379578-de40-4d49-b306-08e847bff96b.png)<br><br>
 Todas estas asignaciones, se realizaron mediante la aplicación de IP configuration que se encuentra en el desktop de cada pc. <br><br>
 ![image](https://user-images.githubusercontent.com/105022476/192127426-ab6fd9b9-891a-4ac0-b749-6dd5f796bbd3.png)
+# Paso 3:
+**_3. Verifique que se haya asignado correctamente las direcciones IP a cada una de las interfaces NIC de los PCs. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada._**<br><br>
+Con el fin de responder la pregunta y verificar que se hayan asignado correctamente las direcciones IP, la máscara de subred y la default gateway usamos el comando ipconfig el cual nos muestra la configuración del PC, como los que precisamente se querían revisar, además de otra información que para este momento nos es irrelevante como IPv6 o la bluetooth connection. A continuación, está la verificación en el PC1, más sin embargo, cabe aclarar que realicé la misma comprobación para cada uno de los PC.<br><br>
+![image](https://user-images.githubusercontent.com/105022476/192127556-36c4dcc7-b50f-4e9c-a63a-0fa6e6792160.png)
 
 
