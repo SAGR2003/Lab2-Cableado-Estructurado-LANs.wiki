@@ -101,5 +101,7 @@ Y para regresar al PC1, sencillamente realiza el mismo trayecto, pero a la inver
 ![image](https://user-images.githubusercontent.com/105022476/192165379-0dd2be16-4f14-4b23-9bc1-8d9b54c21b4b.png)
 
 Y una vez ha llegado al PC1 se ve que el comando de ping arroja una respuesta satisfactoria, como puede ver en la imagen, junto a todo el trayecto de dicho paquete.<br><br>
+![image](https://user-images.githubusercontent.com/105022476/192165426-1eea52eb-15e6-4ce7-ae76-c6b6248767d1.png)
+
 
 
