@@ -56,3 +56,12 @@ Primeramente, en la vista lógica se puede observar que ya está activo este pro
 ![image](https://user-images.githubusercontent.com/105022476/192156040-cfbbb2cc-8bcf-456f-ab36-99b0e310e7e1.png)<br><br>
 Ahora, ¿Cuál Switch fue asignado como puente raíz? Y ¿Por qué?, bueno en la vista lógica podemos observar que el Switch3 es el puente raíz, puesto que sus conexiones todas están designadas, teniendo en cuenta que según la lectura 4.3 de (Juan M. Aranda. Cisco Switch - Basic configuration. Slides), “los puertos que no son raíz compiten por la función de designado o no designado”, lo que significa que la raíz no puede tener puertos no designados, ¿Por qué? Puesto que según la misma lectura ya referenciada en este párrafo, este puente raíz, el cual es el switch con el menor BID dentro del dominio de difusión, se escoge a través del intercambio de BPDU entre switches adyacentes. Más, sin embargo, cabe aclarar que este puente raíz puede configurarse manualmente desde el modo EXEC privilegiado del switch. A continuación puede observar que el switch 3 es la raíz, esto usando el comando **show spanning-tree** en dicho switch.<br><br>
 ![image](https://user-images.githubusercontent.com/105022476/192158972-6e9641a7-66c6-4106-a003-e36f6c21d064.png)
+# Paso 9:
+**_9. Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router R1. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada._** <br><br>
+![image](https://user-images.githubusercontent.com/105022476/192159494-f7ce9c85-04cb-431d-ad6e-2c61c4ea37f4.png)<br><br>
+Como puede observar esta imagen muestra la verificación realizada desde el PC1, usando el comando **telnet** acompañado de las direcciones IP de:
+* El Switch1 el cual se encuentra resaltado en amarillo.
+* El Switch2 el cual se encuentra resaltado en verde.
+* El Switch3 el cual se encuentra resaltado en azul.
+* El Router1 el cual se encuentra resaltado en naranja.
+
