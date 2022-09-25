@@ -1,3 +1,4 @@
+# Paso 1:
 **_1. Monte la topología lógica en la sala de redes emulado (topología física) en CISCO Packet Tracer. Utilice los modelos de Switch CISCO Serie 2960 y Router Cisco 2811._** <br>
 Como se comenta en dicho paso, se realizó el montaje de la topología de red LAN usando únicamente la topología física del programa Cisco Packet Tracer. La cual en la vista lógica luce como en la siguiente imagen: <br><br>
 ![image](https://user-images.githubusercontent.com/105022476/192126936-c49b171a-2669-41cc-b53e-99fc2801ffb3.png)
